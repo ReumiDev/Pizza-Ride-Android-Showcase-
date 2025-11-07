@@ -11,7 +11,7 @@ You play as an ordinary delivery person. Deliver pizzas to grandmas to earn mone
 ## My Contributions 
 All of the sound effects and music. 
 
-**On this project, I was the Programmer and Sound Designer.** 
+**On this project, I was the Sound Designer.** 
 
 My specific responsibilities included: 
 *OST of the game 
